@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شهودتي نور عيني❤️</title>
+    <link rel="stylesheet" href="stayle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="stars-container"></div>
+
+<div class="lock-screen" id="lockScreen">
+    <div class="lock-box">
+        <h2>الموقع ده معمول مخصوص لشهودتي حبيبتي ونور عيني❤️</h2>
+        <div class="fingerprint" onclick="fakeScan()"></div>
+        <input type="password" id="passwordInput" placeholder="الباسورد">
+        <button class="glow-btn" onclick="checkPassword()">دخول ✨</button>
+        <p id="errorMsg"></p>
+    </div>
+</div>
+<nav id="navbar" style="display:none;">
+    <h2 class="logo">شهودتي ❤️</h2>
+    <div class="nav-links">
+        <a href="javascript:void(0)" onclick="showSection('home')">البداية</a>
+        <a href="javascript:void(0)" onclick="showSection('why')">بحبك</a>
+        <a href="javascript:void(0)" onclick="showSection('messages')">السر</a>
+    </div>
+</nav>
+<div id="mainContent" style="display:none;">
+    <section id="home" class="page-section active">
+        <div class="hero">
+            <div class="image-wrapper">
+                <div class="glow-border"></div>
+                <img src="WhatsApp Image 2026-02-25 at 17.19.01.jpeg" class="main-img">
+            </div>
+            <div class="content">
+                <h1 class="typing"></h1>
+                <p>إنتي مش صدفة... إنتي اختيار قلبي، وإنتي الحاجة الوحيدة اللي بطمن وأنا معاها بحبك اوي يانور عيني وعوض ربنا ليا❤️</p>
+                <button class="glow-btn" onclick="showSection('why')">اعرفي انا بموت فيكي ازي✨</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="why" class="page-section">
+        <h2 class="section-title">عايزه تعرفي انا بموت فيكي ليه وازاي ؟</h2>
+        
+        <div class="music-player-container">
+            <div class="music-card">
+                <div class="music-info">
+                    <span class="music-title">خليك معايا - عمرو دياب ❤️</span>
+                    <div class="visualizer">
+                        <span></span><span></span><span></span><span></span>
+                    </div>
+                </div>
+                <button class="music-btn" id="playPauseBtn" onclick="toggleMusic()">
+                    <span id="btnIcon">▶</span>
+                </button>
+            </div>
+            <audio id="bgMusic" loop>
+                <source src="amr.mp3.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="cards-grid">
+            <div class="card"><h3>حبيبتي الأولى  والاخيره وحب عمري❤️</h3><p>إنتي اللي علمتيني يعني إيه اهتمام من غير مقابل، وجودك في يومي هو اللي بيخليني أقدر أكمل وأنا مطمن.</p></div>
+            <div class="card"><h3>ضحكتك بتدوبني ✨</h3><p>لما بتضحكي الدنيا بتنور في عيني، بحس إن كل المشاكل بتصغر وبتهون، ربنا ما يحرمني من الضحكة دي أبداً.</p></div>
+            <div class="card"><h3>سندي وضهري 💪</h3><p>في عز ما الدنيا بتيجي عليا بلاقيكي إنتي الأمان اللي بهرب فيه، إنتي مش بس حبيبتي إنتي جيشي الوحيد. انتتي كل حياتي انا بهرب من الدنيا دي وبجيلط انتي خلتيني احب كل حياتي انا بعشقك بحس حضنك ليا امان  بجد </p></div>
+            <div class="card"><h3>رزق من ربي وبنتي اللي ربنا عوضني بيها💍</h3><p>دايماً بقول إن ربنا بيحبني عشان بعتك ليا، إنتي العوض الجميل اللي كنت مستنيه طول عمري يا أغلى من حياتي.</p></div>
+        </div>
+    </section>
+    <section id="messages" class="page-section">
+        <div class="secret-box">
+            <h2>لو في يوم الدنيا ضاقت بيكي..</h2>
+            <button class="glow-btn" id="revealBtn" onclick="revealSecret()">افتحي قلبي ❤️</button>
+            <div id="secretMessage" class="hidden-msg">
+                <p class="folk-letter">يا شهودتي يا أصل الضحكة اللي بترد الروح يا حتة من قلبي ومن دمي يا غالية يا بنت الأصول يا اللي مفيش منك اتنين في الدنيا دي كلها أنا عايز أقولك إنك شايلة عني كتير ومتحملة معايا المر قبل الحلو وعمرك ما قصرتي ولا جيتي في يوم وقولتي تعبت إنتي الجدعنة كلها وإنتي الست اللي بميت راجل وقت الشدة والطفلة الرقيقة الحنينة وقت ما بنكون سوا أنا من غيرك ولا حاجة وتائه وسط الناس لكن معاكي بحس إني ملك الدنيا وما فيها وماسك النجوم بإيديا يا وش السعد عليا من يوم ما عرفتك والخير مالي حياتي وإنتي البركة اللي في يومي يا ست البنات كلهم أنا لو قعدت أوصف في غلاوتك من هنا لسنة قدام مش هيكفي ولا ربع اللي حاسه بيكي في قلبي إنتي النفس اللي طالع وداخل مني وإنتي النور اللي بشوف بيه السكة الضلمة يا جدعة يا حنينة يا أصيلة يا اللي دايماً سانداني ورافعة راسي قدام الدنيا كلها أنا بوعدك قدام ربنا إني هفضل صاينك وشايلك في نني عيني ومش هخلي دمعة واحدة تنزل من عينيكي غير دمعة الفرحة وبس وإني هكون ليكي السند والبيت والأمان والكتف اللي تميلي عليه وقت ما تضيق بيكي الدنيا يا روح الروح يا أغلى من النفس أنا بحبك حب ميعلمش بيه إلا ربنا حب صافي من غير غرض ولا مصلحة حب إني أشوفك دايماً أحسن واحدة في الدنيا ومبسوطة ومرتاحة البال يا أصيلة يا بنت الحلال يا سكرة حياتي يا شهودتي اللي ملهاش زي ولا بديل في الكون ده كله ربنا يخليكي ليا ويديمك نعمة في حياتي العمر كله يانور عيني وبنتي اللي بعشقهاوصحبتي و حبيبتي. </p>
+                <div class="final-action">
+                    <button class="glow-btn cinema-btn" onclick="cinema()">عرض النهاية السحرية ✨</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+<div id="cinemaEnd" class="cinema-end">
+    <div id="finalText" class="final-text"></div>
+    <button class="close-cinema" onclick="closeCinema()">✕</button>
+</div>
+<script src="min.js"></script>
+</body>
+</html>
